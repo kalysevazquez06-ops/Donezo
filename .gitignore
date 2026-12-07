@@ -1,0 +1,11 @@
+# Compiled output (recreated every time you compile)
+out/
+
+# Your local task database (created automatically when the app runs)
+donezo.db
+
+# Editor files
+.idea/
+.vscode/
+*.iml
+.DS_Store
