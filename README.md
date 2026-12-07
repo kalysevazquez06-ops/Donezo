@@ -21,16 +21,16 @@ JDBC with the "sqlite-jdbc" driver
 Project Structure
 
 Donezo/
-├── src/
-│   ├── DonezoApp.java       <= the window, buttons, and the program's starting point (main)
-│   ├── TaskDatabase.java    <= all database code (create, read, update, delete)
-│   └── Task.java            <= one task (id, title, status, created date)
-├── lib/
-│   └── sqlite-jdbc-3.36.0.3.jar   <= the SQLite driver 
-├── run.bat                  <= compile + run on Windows
-├── run.sh                   <= compile + run on Mac/Linux
-├── .gitignore
-└── README.md
+      src/
+          DonezoApp.java       <= the window, buttons, and the program's starting point (main)
+          TaskDatabase.java    <= all database code (create, read, update, delete)
+          Task.java            <= one task (id, title, status, created date)
+      lib/
+          sqlite-jdbc-3.36.0.3.jar   <= the SQLite driver 
+  run.bat                  <= compile + run on Windows
+  run.sh                   <= compile + run on Mac/Linux
+  .gitignore
+  README.md
 
 How to Compile and Run
 1. Requirements
